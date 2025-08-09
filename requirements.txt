@@ -1,0 +1,52 @@
+# ========================================
+# MI_AGENTE - Requirements Completos
+# ========================================
+# pip install -r requirements.txt
+
+# Core - LangChain y OpenAI
+langchain>=0.2.0
+langgraph>=0.0.40
+langchain_openai>=0.1.2
+openai>=1.30.0
+pydantic>=2.7
+
+# Vector store / embeddings
+faiss-cpu>=1.8.0
+numpy>=1.25
+tqdm>=4.66
+
+# Document processing
+PyMuPDF>=1.23.0        # fitz (PDFs)
+python-docx>=1.1.0     # docx (Word)
+
+# Utilities & env
+python-dotenv>=1.0     # <- IMPORTANTE: no usar 'dotenv'
+httpx>=0.27
+rich>=13.7
+nest_asyncio>=1.5.0    # asyncio en Windows
+typing-extensions>=4.8.0
+
+# LangSmith (tracing & debugging)
+langsmith>=0.1.0
+
+# Compatibilidad de zona horaria
+# backports.zoneinfo>=0.2.1; python_version < "3.9"
+tzdata>=2023.3
+
+# Optional (notebooks & widgets)
+jupyterlab>=4.2
+ipywidgets>=8.1
+
+# Optional (type checking / lint)
+# ruff>=0.4
+# mypy>=1.10
+
+# Dependencias adicionales para compatibilidad total (normalmente innecesarias)
+# setuptools>=68.0.0
+# wheel>=0.41.0
+# pip>=23.0.0
+
+# Desarrollo (opcional)
+# black>=23.0.0   # Formateo
+# flake8>=6.0.0   # Linter
+# pytest>=7.0.0   # Testing

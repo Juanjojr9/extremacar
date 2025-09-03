@@ -9,6 +9,7 @@ langgraph>=0.0.40
 langchain_openai>=0.1.2
 openai>=1.30.0
 pydantic>=2.7
+langchain-tavily
 
 # Vector store / embeddings
 faiss-cpu>=1.8.0

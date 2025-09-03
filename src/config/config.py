@@ -30,6 +30,8 @@ logger.info("Tracing activo: %s", tracing_is_enabled())
 os.environ["LANGSMITH_ENDPOINT"] = os.getenv("LANGSMITH_ENDPOINT", "https://api.smith.langchain.com")
 os.environ["LANGSMITH_API_KEY"] = os.getenv("LANGSMITH_API_KEY", "")
 os.environ["LANGSMITH_PROJECT"] = os.getenv("LANGSMITH_PROJECT", "mi_agente")
+os.environ["TAVILY_API_KEY"] = os.getenv("TAVILY_API_KEY")
+
 
 def configure_asyncio_policy():
     """Configura la política de asyncio para Windows."""

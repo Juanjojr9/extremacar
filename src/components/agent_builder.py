@@ -12,6 +12,7 @@ from src.components.assistant import Assistant
 from src.components.utils import create_tool_node_with_fallback, route_tools
 from src.config.prompt import prompt as mi_prompt
 from src.tools.Herramienta_RAG import Herramienta_RAG
+from src.tools.tavily import TavilyDirectSearch
 
 logger = logging.getLogger(__name__)
 
@@ -27,7 +28,7 @@ class AgentBuilder:
             tools: Lista de herramientas disponibles
         """
         self.model = model
-        self.tools = tools or [Herramienta_RAG]
+        self.tools = tools or [Herramienta_RAG, TavilyDirectSearch]
         self.prompt = mi_prompt
     
     def build(self) -> StateGraph:
